@@ -1,0 +1,12 @@
+# Ignore Python virtual environment
+env/
+
+# Ignore cache and compiled files
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
+
+# Ignore sensitive credentials (if needed)
+*.json
